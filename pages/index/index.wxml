@@ -1,0 +1,34 @@
+<page-meta page-style="{{themeStyle}}"></page-meta>
+<view class="shell">
+  <view class="hero card hero-minimal">
+    
+    <!-- 背景装饰 -->
+    <view class="deco-circle-1"></view>
+    <view class="deco-circle-2"></view>
+
+    <view class="hero-content">
+      <view class="badge-tag">🔥 2026 全网最缺德测试</view>
+      
+      <view class="hero-title-wrap">
+        <view class="title-line-1"><text class="strikethrough">MBTI</text> 已经过时了</view>
+        <view class="title-line-2">欢迎来到</view>
+        <view class="title-huge">SBTI</view>
+        <view class="title-sub-huge">摆烂人格测试</view>
+      </view>
+
+      <view class="hero-desc">
+        <text>拒绝刻板标签，直击灵魂深处的阴暗面。\n你敢面对真实的自己吗？</text>
+      </view>
+
+      <view class="hero-actions">
+        <button class="btn-primary btn-pulse" bindtap="handleStart">接受灵魂拷问</button>
+      </view>
+      
+      <view class="intro-footer">
+        <text>⚠️ 本测试极具攻击性，玻璃心请火速撤离</text>
+        <text class="footer-note">（仅供娱乐，切勿当真）</text>
+      </view>
+    </view>
+
+  </view>
+</view>

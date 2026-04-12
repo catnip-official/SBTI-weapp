@@ -1,0 +1,13 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/test/test",
+    "pages/result/result"
+  ],
+  "window": {
+    "navigationBarTitleText": "SBTI摆烂人格测试",
+    "navigationBarBackgroundColor": "#F2F8FF",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F2F8FF"
+  }
+}

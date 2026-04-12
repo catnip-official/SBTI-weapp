@@ -1,0 +1,185 @@
+.shell {
+  padding: 24rpx 32rpx 112rpx;
+}
+
+.test-wrap {
+  margin-top: 44rpx;
+  padding: 44rpx;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 32rpx;
+  margin-bottom: 36rpx;
+  flex-wrap: wrap;
+}
+
+.progress {
+  flex: 1;
+  min-width: 240rpx;
+  height: 20rpx;
+  background: var(--option-bg);
+  border-radius: 999px;
+  overflow: hidden;
+  border: 1px solid var(--border-color);
+}
+
+.progress-inner {
+  height: 100%;
+  background: var(--primary-color);
+  border-radius: inherit;
+  transition: width 0.22s ease;
+}
+
+.progress-text {
+  color: var(--text-sub);
+  font-size: 26rpx;
+  white-space: nowrap;
+}
+
+.question {
+  border: 1px solid var(--border-color);
+  border-radius: 36rpx;
+  padding: 36rpx;
+  background: var(--card-bg);
+}
+
+.question-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24rpx;
+  margin-bottom: 20rpx;
+  color: var(--text-sub);
+  font-size: 24rpx;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 12rpx;
+  border-radius: 999px;
+  padding: 12rpx 20rpx;
+  background: var(--option-selected-bg);
+  border: 1px solid var(--border-color);
+  color: var(--text-sub);
+}
+
+.meta-side {
+  flex: 1;
+  text-align: right;
+}
+
+.question-title {
+  font-size: 32rpx;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  color: var(--text-main);
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+  margin-top: 28rpx;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 24rpx;
+  padding: 28rpx;
+  border-radius: 28rpx;
+  border: 1px solid var(--border-color);
+  background: var(--option-bg);
+  transition: all 0.2s ease;
+}
+
+.option.selected {
+  border-color: var(--primary-color);
+  background: var(--option-selected-bg);
+}
+
+.option-code {
+  font-weight: 800;
+  color: var(--primary-color);
+  min-width: 44rpx;
+  font-size: 28rpx;
+}
+
+.option-label {
+  flex: 1;
+  font-size: 28rpx;
+  line-height: 1.55;
+  color: var(--text-main);
+}
+
+.hint-box {
+  margin-top: 40rpx;
+  padding-top: 30rpx;
+  border-top: 1px dashed var(--border-color);
+  text-align: center;
+}
+
+.hint {
+  color: var(--text-sub);
+  font-size: 24rpx;
+  line-height: 1.7;
+  display: block;
+}
+
+/* 弹窗样式 */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  padding: 40rpx;
+}
+
+.modal-card {
+  background: var(--card-bg);
+  border-radius: 44rpx;
+  padding: 48rpx 40rpx;
+  width: 100%;
+  max-width: 600rpx;
+  box-shadow: 0 24rpx 80rpx rgba(0, 0, 0, 0.1);
+  border: 1px solid var(--border-color);
+}
+
+.modal-title {
+  font-size: 36rpx;
+  font-weight: 700;
+  color: var(--text-main);
+  text-align: center;
+  margin-bottom: 24rpx;
+}
+
+.modal-content {
+  font-size: 28rpx;
+  color: var(--text-sub);
+  line-height: 1.7;
+  text-align: center;
+  margin-bottom: 48rpx;
+  white-space: pre-wrap;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 20rpx;
+}
+
+.modal-actions button {
+  flex: 1;
+  margin: 0;
+  padding: 20rpx 0;
+  font-size: 30rpx;
+}

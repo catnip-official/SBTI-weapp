@@ -1,0 +1,50 @@
+<page-meta page-style="{{themeStyle}}"></page-meta>
+<view class="shell" wx:if="{{currentQuestion}}">
+  <view class="test-wrap card">
+    <view class="topbar">
+      <view class="progress">
+        <view class="progress-inner" style="width: {{percent}}%;"></view>
+      </view>
+      <text class="progress-text">{{answeredCount}} / {{total}}</text>
+    </view>
+
+    <view class="question">
+      <view class="question-meta">
+        <view class="badge">第 {{currentIndex + 1}} 题</view>
+        <text class="meta-side">{{metaLabel}}</text>
+      </view>
+      <text class="question-title">{{currentQuestion.text}}</text>
+      <view class="options">
+        <view
+          wx:for="{{currentQuestion.options}}"
+          wx:key="value"
+          wx:for-index="oi"
+          class="option {{selectedValue == item.value ? 'selected' : ''}}"
+          data-value="{{item.value}}"
+          bindtap="onOptionTap"
+        >
+          <view class="option-code">{{optionLetters[oi] || (oi + 1)}}</view>
+          <text class="option-label">{{item.label}}</text>
+        </view>
+      </view>
+      
+      <view class="hint-box">
+        <text class="hint">{{isLast ? '最后一题，选择后将进行最终确认。' : '选一项后将自动进入下一题。'}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 提交确认弹窗 -->
+  <view class="modal-overlay" wx:if="{{showSubmitModal}}">
+    <view class="modal-card">
+      <view class="modal-title">灵魂拷问结束</view>
+      <view class="modal-content">
+        <text>你的电子魂魄已准备好接受最终审判。\n\n如果刚才手抖选错了，或者良心发现想重新做人，现在还有最后一次反悔的机会。</text>
+      </view>
+      <view class="modal-actions">
+        <button class="btn-secondary" bindtap="onModalRestart">重新做人</button>
+        <button class="btn-primary" bindtap="onModalSubmit">接受审判</button>
+      </view>
+    </view>
+  </view>
+</view>

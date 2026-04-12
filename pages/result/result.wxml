@@ -1,0 +1,68 @@
+<page-meta page-style="{{themeStyle}}"></page-meta>
+<view class="shell" wx:if="{{result}}">
+  <view class="result-wrap card">
+    <view class="result-layout">
+      <view class="result-top">
+        <view class="poster-box {{typeImage ? '' : 'no-image'}}">
+          <image
+            wx:if="{{typeImage}}"
+            class="poster-image"
+            src="{{typeImage}}"
+            mode="aspectFit"
+          />
+          <text class="poster-caption">{{finalType.intro}}</text>
+        </view>
+
+        <view class="type-box">
+          <text class="type-kicker">{{result.modeKicker}}</text>
+          <text class="type-name">{{finalType.code}}（{{finalType.cn}}）</text>
+          <view class="match">{{result.badge}}</view>
+          <text class="type-subname">{{result.sub}}</text>
+        </view>
+      </view>
+
+      <view class="analysis-box">
+        <view class="section-title">该人格的简单解读</view>
+        <text class="analysis-text">{{finalType.desc}}</text>
+      </view>
+
+      <view class="dim-box">
+        <view class="section-title">十五维度评分</view>
+        <view class="dim-list">
+          <view wx:for="{{dimensions}}" wx:key="key" class="dim-item">
+            <view class="dim-item-top">
+              <text class="dim-item-name">{{item.name}}</text>
+              <text class="dim-item-score">{{item.level}} / {{item.score}}分</text>
+            </view>
+            <text class="dim-item-desc">{{item.explanation}}</text>
+          </view>
+        </view>
+      </view>
+
+      <view class="note-box">
+        <view class="section-title">友情提示</view>
+        <text class="note-text">{{funNote}}</text>
+      </view>
+
+      <view class="author-box">
+        <view class="author-summary" bindtap="toggleAuthor">
+          <text class="author-summary-text">声明</text>
+          <text class="author-toggle">{{authorOpen ? '收起' : '展开'}}</text>
+        </view>
+        <view wx:if="{{authorOpen}}" class="author-content">
+          <text class="author-p">
+            本测试仅供娱乐，无法很好的平衡娱乐和专业性，因此对于一些人格的阐释较为模糊或完全不准（如屌丝可能并非真的屌丝），如有冒犯非常抱歉！
+          </text>
+          <text class="author-p">好玩为主，请勿用于盈利。</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="result-actions">
+      <view class="btn-row">
+        <button class="btn-secondary" bindtap="handleRestart">重新测试</button>
+        <button class="btn-primary" bindtap="goHome">回到首页</button>
+      </view>
+    </view>
+  </view>
+</view>
